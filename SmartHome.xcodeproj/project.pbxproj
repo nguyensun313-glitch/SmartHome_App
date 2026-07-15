@@ -1,0 +1,570 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		06C2C483C8EDDA89B3C13C95 /* TvView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF2BA2F000C417E9C2A02027 /* TvView.swift */; };
+		12D4B859167085341B8FBE4D /* DeviceToggleCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FE5229F332D6BEF83EFEEA4 /* DeviceToggleCard.swift */; };
+		15A99AD7C009DC9510F3EC27 /* PrimaryButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9A73D63F0EEF05D1F159F28 /* PrimaryButton.swift */; };
+		170B1E9AFF7A8FB217EFDD0B /* SignInView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32C504AD0CE9B23BF0896949 /* SignInView.swift */; };
+		179DF4042FFCC9A315001157 /* DualControlView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C62D862885E673BFE3F7CFCD /* DualControlView.swift */; };
+		254DE10E3552B423AD8A19B8 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A59A00296DC90EB459F625D /* MainTabView.swift */; };
+		26DACCC7938D737C4038B03B /* RoomsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28DD4FB1CAFF534D0BCDAC8E /* RoomsView.swift */; };
+		29D57A321525F60D126CBA94 /* LivingRoomView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF38E687556BE89374C10985 /* LivingRoomView.swift */; };
+		2E45C71191D50E2F7EE0F237 /* SmartHomeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B989D768BEE87ECEFAFC20F /* SmartHomeApp.swift */; };
+		33FEB26E0279FAF5680A43C4 /* ThermostatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DFDACE8F39043FECC0283A7 /* ThermostatView.swift */; };
+		4DB6575D95058F58C9FA94E5 /* Route.swift in Sources */ = {isa = PBXBuildFile; fileRef = 217323687AF26CD458796729 /* Route.swift */; };
+		4E7DA5029420439C4EBAA0BF /* CardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8D002F07AF060F97D35EC13 /* CardView.swift */; };
+		5127B1219844C4673C8C9FDF /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC2DDB3CF8C538D4BD3DE667 /* SettingsView.swift */; };
+		55DEEBC27F3A7E058218980B /* DevicesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E890DD14992A9347D62C2F1C /* DevicesView.swift */; };
+		628F4B2C4999B540056B6750 /* ScreenHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6530B320C3280648C1AD1C72 /* ScreenHeader.swift */; };
+		650E79CF5CB48241CC190C75 /* BarChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5D54977D6F83B93A71BB26 /* BarChartView.swift */; };
+		6CB91B33CD4C697EE5894212 /* ClimateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64081F4D8F5DBD5EAF2CDF7E /* ClimateView.swift */; };
+		6E645D5FD982CCB8325EE220 /* SecondaryButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1B0143B196563CD4C9F1019 /* SecondaryButton.swift */; };
+		6FE7A850FDAD3A2178BE300C /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 510E02D01CABD9970BA6B36E /* ProfileView.swift */; };
+		75B269304EE1033E6B86560E /* Localization.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8F6326AAB26727ADBF6B454 /* Localization.swift */; };
+		75D3C7033B1E0A313B2A2374 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB58B0D8D0F3E4A33DBD6C7D /* AppTheme.swift */; };
+		82FA82E4C6D8C2383963DA9F /* StatisticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7F13BABCB8FC440762DABF8 /* StatisticsView.swift */; };
+		84A8D26C0EF22551DE4040EC /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7350320D7F1AFFE6323674E0 /* Models.swift */; };
+		914F483D91EC5286FC7344A1 /* MenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78F03F61460C1E01284931BD /* MenuView.swift */; };
+		961BD1FA4F3D18F4B3ED43E1 /* FridgeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCA58FFD2B237B15FF77D3C6 /* FridgeView.swift */; };
+		ACF6DE5A8F6933ED6CAACA91 /* WelcomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9D6B620838A3EC3E8BFC0BA /* WelcomeView.swift */; };
+		BCF0C1DE647B8242D949C3B4 /* GenericDeviceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A841E3CABE88D5D89CB1AC5A /* GenericDeviceView.swift */; };
+		C26E7FD1C1956AF6D09F824E /* ScenesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4ADB30ADA48D17899ABDC5B6 /* ScenesView.swift */; };
+		CDBE8D4022640799DEBEF645 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 038BE168C1F672516F15C9CE /* ContentView.swift */; };
+		D40C47A6EB02AD383CB815C0 /* CircularDial.swift in Sources */ = {isa = PBXBuildFile; fileRef = B11F1806F73AAB10D7CD7BEA /* CircularDial.swift */; };
+		DA2B65F5DD79FB4156500F82 /* AppColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 297A2839509D55921EDA502D /* AppColors.swift */; };
+		E678499C4A20340CCDE7CFDA /* DeviceScheduleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B20E8209A8622E9C6B74C85 /* DeviceScheduleView.swift */; };
+		EF9BAC880C7E260FAC4479F4 /* Color+Hex.swift in Sources */ = {isa = PBXBuildFile; fileRef = 782EE516160DDF7E9AA9D4D5 /* Color+Hex.swift */; };
+		F2C9911974ABA36C1FA1C49B /* SmartHomeFlowTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCC3563DB6AA04B32FA6D2D8 /* SmartHomeFlowTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		068CB68FCFEF6364D004A2E9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5B5638216B78022F332EB0F7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9FCE64B6F11B77459FF38460;
+			remoteInfo = SmartHome;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		038BE168C1F672516F15C9CE /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		217323687AF26CD458796729 /* Route.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Route.swift; sourceTree = "<group>"; };
+		28DD4FB1CAFF534D0BCDAC8E /* RoomsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoomsView.swift; sourceTree = "<group>"; };
+		297A2839509D55921EDA502D /* AppColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppColors.swift; sourceTree = "<group>"; };
+		32C504AD0CE9B23BF0896949 /* SignInView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignInView.swift; sourceTree = "<group>"; };
+		3A5D54977D6F83B93A71BB26 /* BarChartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarChartView.swift; sourceTree = "<group>"; };
+		4ADB30ADA48D17899ABDC5B6 /* ScenesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScenesView.swift; sourceTree = "<group>"; };
+		510E02D01CABD9970BA6B36E /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		64081F4D8F5DBD5EAF2CDF7E /* ClimateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClimateView.swift; sourceTree = "<group>"; };
+		6530B320C3280648C1AD1C72 /* ScreenHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenHeader.swift; sourceTree = "<group>"; };
+		6A59A00296DC90EB459F625D /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		70B4047A9F7CB9CEA283DDE4 /* SmartHome.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = SmartHome.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7350320D7F1AFFE6323674E0 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		782EE516160DDF7E9AA9D4D5 /* Color+Hex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Hex.swift"; sourceTree = "<group>"; };
+		78F03F61460C1E01284931BD /* MenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuView.swift; sourceTree = "<group>"; };
+		7B20E8209A8622E9C6B74C85 /* DeviceScheduleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceScheduleView.swift; sourceTree = "<group>"; };
+		7DFDACE8F39043FECC0283A7 /* ThermostatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThermostatView.swift; sourceTree = "<group>"; };
+		8B989D768BEE87ECEFAFC20F /* SmartHomeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmartHomeApp.swift; sourceTree = "<group>"; };
+		8FE5229F332D6BEF83EFEEA4 /* DeviceToggleCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceToggleCard.swift; sourceTree = "<group>"; };
+		A841E3CABE88D5D89CB1AC5A /* GenericDeviceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenericDeviceView.swift; sourceTree = "<group>"; };
+		A8F6326AAB26727ADBF6B454 /* Localization.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Localization.swift; sourceTree = "<group>"; };
+		A9A73D63F0EEF05D1F159F28 /* PrimaryButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrimaryButton.swift; sourceTree = "<group>"; };
+		AF2BA2F000C417E9C2A02027 /* TvView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TvView.swift; sourceTree = "<group>"; };
+		AF38E687556BE89374C10985 /* LivingRoomView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LivingRoomView.swift; sourceTree = "<group>"; };
+		B11F1806F73AAB10D7CD7BEA /* CircularDial.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircularDial.swift; sourceTree = "<group>"; };
+		B6957699436A828FA24C33B4 /* SmartHomeUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = SmartHomeUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C62D862885E673BFE3F7CFCD /* DualControlView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DualControlView.swift; sourceTree = "<group>"; };
+		CB58B0D8D0F3E4A33DBD6C7D /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		D7F13BABCB8FC440762DABF8 /* StatisticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsView.swift; sourceTree = "<group>"; };
+		E890DD14992A9347D62C2F1C /* DevicesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DevicesView.swift; sourceTree = "<group>"; };
+		E8D002F07AF060F97D35EC13 /* CardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardView.swift; sourceTree = "<group>"; };
+		E9D6B620838A3EC3E8BFC0BA /* WelcomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomeView.swift; sourceTree = "<group>"; };
+		F1B0143B196563CD4C9F1019 /* SecondaryButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecondaryButton.swift; sourceTree = "<group>"; };
+		FC2DDB3CF8C538D4BD3DE667 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		FCA58FFD2B237B15FF77D3C6 /* FridgeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FridgeView.swift; sourceTree = "<group>"; };
+		FCC3563DB6AA04B32FA6D2D8 /* SmartHomeFlowTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmartHomeFlowTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0DA40C30D8869A8FAB6F7001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				70B4047A9F7CB9CEA283DDE4 /* SmartHome.app */,
+				B6957699436A828FA24C33B4 /* SmartHomeUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4EF572006E7FF6FEA8E586C1 /* SmartHome */ = {
+			isa = PBXGroup;
+			children = (
+				038BE168C1F672516F15C9CE /* ContentView.swift */,
+				6A59A00296DC90EB459F625D /* MainTabView.swift */,
+				8B989D768BEE87ECEFAFC20F /* SmartHomeApp.swift */,
+				86AE880C38EF837A0AA89A3F /* Components */,
+				E28FCB5F158391E4E225A42C /* Localization */,
+				EC4252605D73C32E15C76D4B /* Models */,
+				55B97EAF4903D520C82D29A7 /* Navigation */,
+				7B38CA2C7A9D81C8F1270E78 /* Screens */,
+				9A910D743F4AC0C9D1DEBA58 /* Theme */,
+			);
+			path = SmartHome;
+			sourceTree = "<group>";
+		};
+		55B97EAF4903D520C82D29A7 /* Navigation */ = {
+			isa = PBXGroup;
+			children = (
+				217323687AF26CD458796729 /* Route.swift */,
+			);
+			path = Navigation;
+			sourceTree = "<group>";
+		};
+		57F611AC0D2BDE4AEB9190DE = {
+			isa = PBXGroup;
+			children = (
+				4EF572006E7FF6FEA8E586C1 /* SmartHome */,
+				62D0C680D74B509C1A2D3A59 /* SmartHomeUITests */,
+				0DA40C30D8869A8FAB6F7001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		62D0C680D74B509C1A2D3A59 /* SmartHomeUITests */ = {
+			isa = PBXGroup;
+			children = (
+				FCC3563DB6AA04B32FA6D2D8 /* SmartHomeFlowTests.swift */,
+			);
+			path = SmartHomeUITests;
+			sourceTree = "<group>";
+		};
+		7B38CA2C7A9D81C8F1270E78 /* Screens */ = {
+			isa = PBXGroup;
+			children = (
+				64081F4D8F5DBD5EAF2CDF7E /* ClimateView.swift */,
+				7B20E8209A8622E9C6B74C85 /* DeviceScheduleView.swift */,
+				E890DD14992A9347D62C2F1C /* DevicesView.swift */,
+				C62D862885E673BFE3F7CFCD /* DualControlView.swift */,
+				FCA58FFD2B237B15FF77D3C6 /* FridgeView.swift */,
+				A841E3CABE88D5D89CB1AC5A /* GenericDeviceView.swift */,
+				AF38E687556BE89374C10985 /* LivingRoomView.swift */,
+				78F03F61460C1E01284931BD /* MenuView.swift */,
+				510E02D01CABD9970BA6B36E /* ProfileView.swift */,
+				28DD4FB1CAFF534D0BCDAC8E /* RoomsView.swift */,
+				4ADB30ADA48D17899ABDC5B6 /* ScenesView.swift */,
+				FC2DDB3CF8C538D4BD3DE667 /* SettingsView.swift */,
+				32C504AD0CE9B23BF0896949 /* SignInView.swift */,
+				D7F13BABCB8FC440762DABF8 /* StatisticsView.swift */,
+				7DFDACE8F39043FECC0283A7 /* ThermostatView.swift */,
+				AF2BA2F000C417E9C2A02027 /* TvView.swift */,
+				E9D6B620838A3EC3E8BFC0BA /* WelcomeView.swift */,
+			);
+			path = Screens;
+			sourceTree = "<group>";
+		};
+		86AE880C38EF837A0AA89A3F /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				3A5D54977D6F83B93A71BB26 /* BarChartView.swift */,
+				E8D002F07AF060F97D35EC13 /* CardView.swift */,
+				B11F1806F73AAB10D7CD7BEA /* CircularDial.swift */,
+				8FE5229F332D6BEF83EFEEA4 /* DeviceToggleCard.swift */,
+				A9A73D63F0EEF05D1F159F28 /* PrimaryButton.swift */,
+				6530B320C3280648C1AD1C72 /* ScreenHeader.swift */,
+				F1B0143B196563CD4C9F1019 /* SecondaryButton.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		9A910D743F4AC0C9D1DEBA58 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				297A2839509D55921EDA502D /* AppColors.swift */,
+				CB58B0D8D0F3E4A33DBD6C7D /* AppTheme.swift */,
+				782EE516160DDF7E9AA9D4D5 /* Color+Hex.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		E28FCB5F158391E4E225A42C /* Localization */ = {
+			isa = PBXGroup;
+			children = (
+				A8F6326AAB26727ADBF6B454 /* Localization.swift */,
+			);
+			path = Localization;
+			sourceTree = "<group>";
+		};
+		EC4252605D73C32E15C76D4B /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				7350320D7F1AFFE6323674E0 /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9FCE64B6F11B77459FF38460 /* SmartHome */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AFE1B93705326F4EE0923A4B /* Build configuration list for PBXNativeTarget "SmartHome" */;
+			buildPhases = (
+				0407C8C91D2B37068AD43601 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SmartHome;
+			packageProductDependencies = (
+			);
+			productName = SmartHome;
+			productReference = 70B4047A9F7CB9CEA283DDE4 /* SmartHome.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A5232153182894C013E6098F /* SmartHomeUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B8D9BC6CD54EAC0BB1BCB10F /* Build configuration list for PBXNativeTarget "SmartHomeUITests" */;
+			buildPhases = (
+				CDF5C83FD9E78BEE5A528EDE /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1F10281D1B02F923F13C4D88 /* PBXTargetDependency */,
+			);
+			name = SmartHomeUITests;
+			packageProductDependencies = (
+			);
+			productName = SmartHomeUITests;
+			productReference = B6957699436A828FA24C33B4 /* SmartHomeUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5B5638216B78022F332EB0F7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					A5232153182894C013E6098F = {
+						TestTargetID = 9FCE64B6F11B77459FF38460;
+					};
+				};
+			};
+			buildConfigurationList = E0785C8C28603F20DDDEDA6B /* Build configuration list for PBXProject "SmartHome" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 57F611AC0D2BDE4AEB9190DE;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 0DA40C30D8869A8FAB6F7001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9FCE64B6F11B77459FF38460 /* SmartHome */,
+				A5232153182894C013E6098F /* SmartHomeUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0407C8C91D2B37068AD43601 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DA2B65F5DD79FB4156500F82 /* AppColors.swift in Sources */,
+				75D3C7033B1E0A313B2A2374 /* AppTheme.swift in Sources */,
+				650E79CF5CB48241CC190C75 /* BarChartView.swift in Sources */,
+				4E7DA5029420439C4EBAA0BF /* CardView.swift in Sources */,
+				D40C47A6EB02AD383CB815C0 /* CircularDial.swift in Sources */,
+				6CB91B33CD4C697EE5894212 /* ClimateView.swift in Sources */,
+				EF9BAC880C7E260FAC4479F4 /* Color+Hex.swift in Sources */,
+				CDBE8D4022640799DEBEF645 /* ContentView.swift in Sources */,
+				E678499C4A20340CCDE7CFDA /* DeviceScheduleView.swift in Sources */,
+				12D4B859167085341B8FBE4D /* DeviceToggleCard.swift in Sources */,
+				55DEEBC27F3A7E058218980B /* DevicesView.swift in Sources */,
+				179DF4042FFCC9A315001157 /* DualControlView.swift in Sources */,
+				961BD1FA4F3D18F4B3ED43E1 /* FridgeView.swift in Sources */,
+				BCF0C1DE647B8242D949C3B4 /* GenericDeviceView.swift in Sources */,
+				29D57A321525F60D126CBA94 /* LivingRoomView.swift in Sources */,
+				75B269304EE1033E6B86560E /* Localization.swift in Sources */,
+				254DE10E3552B423AD8A19B8 /* MainTabView.swift in Sources */,
+				914F483D91EC5286FC7344A1 /* MenuView.swift in Sources */,
+				84A8D26C0EF22551DE4040EC /* Models.swift in Sources */,
+				15A99AD7C009DC9510F3EC27 /* PrimaryButton.swift in Sources */,
+				6FE7A850FDAD3A2178BE300C /* ProfileView.swift in Sources */,
+				26DACCC7938D737C4038B03B /* RoomsView.swift in Sources */,
+				4DB6575D95058F58C9FA94E5 /* Route.swift in Sources */,
+				C26E7FD1C1956AF6D09F824E /* ScenesView.swift in Sources */,
+				628F4B2C4999B540056B6750 /* ScreenHeader.swift in Sources */,
+				6E645D5FD982CCB8325EE220 /* SecondaryButton.swift in Sources */,
+				5127B1219844C4673C8C9FDF /* SettingsView.swift in Sources */,
+				170B1E9AFF7A8FB217EFDD0B /* SignInView.swift in Sources */,
+				2E45C71191D50E2F7EE0F237 /* SmartHomeApp.swift in Sources */,
+				82FA82E4C6D8C2383963DA9F /* StatisticsView.swift in Sources */,
+				33FEB26E0279FAF5680A43C4 /* ThermostatView.swift in Sources */,
+				06C2C483C8EDDA89B3C13C95 /* TvView.swift in Sources */,
+				ACF6DE5A8F6933ED6CAACA91 /* WelcomeView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CDF5C83FD9E78BEE5A528EDE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F2C9911974ABA36C1FA1C49B /* SmartHomeFlowTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1F10281D1B02F923F13C4D88 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9FCE64B6F11B77459FF38460 /* SmartHome */;
+			targetProxy = 068CB68FCFEF6364D004A2E9 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		02627008255CF2CADB44EF05 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vuhaian.smarthome;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		40E7EEE9120FA6407E498497 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGNING_ALLOWED = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.vuhaian.smarthome.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = SmartHome;
+			};
+			name = Debug;
+		};
+		5AD080932B00CDF81FBBC182 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		7CEFC346C914245532387BA4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vuhaian.smarthome;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B6B7BCCD5B5E9701298460EC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGNING_ALLOWED = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.vuhaian.smarthome.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = SmartHome;
+			};
+			name = Release;
+		};
+		D16C2645E8D5850B7010ABBF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AFE1B93705326F4EE0923A4B /* Build configuration list for PBXNativeTarget "SmartHome" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				02627008255CF2CADB44EF05 /* Debug */,
+				7CEFC346C914245532387BA4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B8D9BC6CD54EAC0BB1BCB10F /* Build configuration list for PBXNativeTarget "SmartHomeUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				40E7EEE9120FA6407E498497 /* Debug */,
+				B6B7BCCD5B5E9701298460EC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E0785C8C28603F20DDDEDA6B /* Build configuration list for PBXProject "SmartHome" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D16C2645E8D5850B7010ABBF /* Debug */,
+				5AD080932B00CDF81FBBC182 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5B5638216B78022F332EB0F7 /* Project object */;
+}
